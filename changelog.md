@@ -1,3 +1,8 @@
+### 猫窝 · QQBot v1.8.3
+
+- 修复 SnowLuma 进程注入页一直卡在「等待连接」且无法识别已登录 QQ 账号的问题：保护 LinuxQQ 主进程 `/proc/<pid>/environ` 免受 Chromium 进程名改写覆盖，并统一通信套接字目录至 `/tmp/snowluma-0`
+- 优化 SnowLuma 原生组件预加载引导与热重连逻辑：热重连 WebSocket 时保留存活 QQ 进程的通信管道，不再误删活动套接字
+
 ### 猫窝 · QQBot v1.8.2
 
 - 移除默认 `napcat` 容器设备名称与 `hosts` 特征词：首次运行自动生成并固定独立的常规桌面设备名（如 `Ubuntu-XXXX`），降低新设备登录特征风控概率
